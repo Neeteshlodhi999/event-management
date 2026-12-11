@@ -20,6 +20,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         auth: resolve(__dirname, 'auth/index.html'),
+        forgotPassword: resolve(__dirname, 'forgot-password/index.html'),
         resetPassword: resolve(__dirname, 'reset-password/index.html'),
       },
     },

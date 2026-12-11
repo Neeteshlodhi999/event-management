@@ -16,6 +16,11 @@ tmp/
 verify-*/
 *.zip
 
+# Local secrets — keep credentials and connection strings out of Git.
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
